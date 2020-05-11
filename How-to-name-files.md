@@ -1,4 +1,4 @@
-Copied from the excellent Jenny Bryan's namming-slides:
+Copied from the excellent Jenny Bryan's [namming-slides](https://speakerdeck.com/jennybc/how-to-name-files):
 
 Three principles for file names:
 
