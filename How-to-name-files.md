@@ -10,4 +10,6 @@ Three principles for file names:
 
 * human readable
 
+  => meaning that name contains information on content
+
 * plays well with default ordering
