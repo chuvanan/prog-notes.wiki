@@ -6,7 +6,7 @@ Three principles for file names:
   * regular expression and globbing friendly
   * easy to compute on
 
-  => aims to make it simple to manipulate files programmatically
+  => aims to make it simple to manipulate (search, extract info from) files programmatically
 
 * human readable
 
